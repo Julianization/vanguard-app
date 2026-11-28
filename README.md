@@ -1,4 +1,4 @@
-<a href="https://chengkaixu123.github.io/vanguard/">
+<a href="https://julianization.github.io/vanguard/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.webp">
     <img src=".github/assets/hero-light.webp" width="100%" alt="On a rainy walkway at night, a giant pink hologram looks down at a man. Vanguard: from using AI to leading it.">
@@ -12,15 +12,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ChengkaiXu123/vanguard-app?style=flat-square&label=release&color=E67700"></a>
+  <a href="https://github.com/Julianization/vanguard-app/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Julianization/vanguard-app?style=flat-square&label=release&color=E67700"></a>
   <img alt="macOS 13.4 or later" src="https://img.shields.io/badge/macOS-13.4%2B-1D1D1F?style=flat-square&logo=apple&logoColor=white">
   <img alt="Apple silicon" src="https://img.shields.io/badge/Apple%20silicon-arm64-1D1D1F?style=flat-square">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ChengkaiXu123/vanguard-app/total?style=flat-square&color=0A7CFF"></a>
+  <a href="https://github.com/Julianization/vanguard-app/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Julianization/vanguard-app/total?style=flat-square&color=0A7CFF"></a>
   <a href="https://github.com/stablyai/orca"><img alt="Built on Orca" src="https://img.shields.io/badge/built%20on-Orca-6E6E73?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg">
+  <a href="https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/download-dark.svg">
       <img src=".github/assets/download-light.svg" height="52" alt="Download for macOS">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chengkaixu123.github.io/vanguard/"><b>Website</b></a>
+  <a href="https://julianization.github.io/vanguard/"><b>Website</b></a>
   &nbsp;·&nbsp; <a href="#the-film">Film</a>
   &nbsp;·&nbsp; <a href="#install">Install</a>
   &nbsp;·&nbsp; <a href="#faq">FAQ</a>
@@ -50,7 +50,7 @@
 
 ## The film
 
-<a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard-film-1080p.mp4">
+<a href="https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard-film-1080p.mp4">
   <img src=".github/assets/film-poster.jpg" width="100%" alt="The Vanguard film: the honey-jelly icon glowing over the curve of the Earth. Click to play.">
 </a>
 
@@ -60,10 +60,10 @@
 
 ## Install
 
-1. **Download** [`Vanguard.dmg`](https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg), open it and drag Vanguard into **Applications**. Or in a terminal:
+1. **Download** [`Vanguard.dmg`](https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg), open it and drag Vanguard into **Applications**. Or in a terminal:
 
    ```bash
-   curl -L -o ~/Downloads/Vanguard.dmg https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg && open ~/Downloads/Vanguard.dmg
+   curl -L -o ~/Downloads/Vanguard.dmg https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg && open ~/Downloads/Vanguard.dmg
    ```
 
 2. **Allow it once.** macOS blocks the first launch of an app from outside the App Store: open **System Settings → Privacy & Security** and choose **Open Anyway**. If it says the app is damaged, run:
@@ -130,14 +130,14 @@ Agents like Claude Code and Codex are already the strongest, fastest‑moving ex
 <details>
 <summary><b>Can I have just the notch HUD?</b></summary>
 <br>
-Yes: <a href="https://github.com/ChengkaiXu123/si-future-hud">SI Future HUD</a> stays maintained. When you want a whole squad, add Vanguard. The two live side by side, each with its own data folder.
+Yes: <a href="https://github.com/Julianization/si-future-hud">SI Future HUD</a> stays maintained. When you want a whole squad, add Vanguard. The two live side by side, each with its own data folder.
 </details>
 
 <br>
 
-<a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/family.jpg" width="100%" alt="Two products. Vanguard, the whole squad. SI Future HUD, just the notch."></a>
+<a href="https://github.com/Julianization/si-future-hud"><img src=".github/assets/family.jpg" width="100%" alt="Two products. Vanguard, the whole squad. SI Future HUD, just the notch."></a>
 
-<p align="center"><b>Vanguard</b> for the whole squad &nbsp;·&nbsp; <a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a> for just the notch</p>
+<p align="center"><b>Vanguard</b> for the whole squad &nbsp;·&nbsp; <a href="https://github.com/Julianization/si-future-hud"><b>SI Future HUD</b></a> for just the notch</p>
 
 <br>
 
@@ -149,5 +149,5 @@ Vanguard is built on the open‑source [Orca](https://github.com/stablyai/orca) 
 
 <p align="center">
   <img src=".github/assets/icon.png" width="44" alt=""><br>
-  <sub>Made by <a href="https://github.com/ChengkaiXu123">Chengkai Xu</a> · screenshots and clips use sample data</sub>
+  <sub>Made by <a href="https://github.com/Julianization">Chengkai Xu</a> · screenshots and clips use sample data</sub>
 </p>
