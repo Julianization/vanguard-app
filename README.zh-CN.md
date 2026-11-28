@@ -1,4 +1,4 @@
-<a href="https://chengkaixu123.github.io/vanguard/">
+<a href="https://julianization.github.io/vanguard/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark-zh.webp">
     <img src=".github/assets/hero-light-zh.webp" width="100%" alt="雨夜的天桥上，巨型粉色全息果冻俯视着一个仰头的人。Vanguard：从使用 AI，到带领 AI。">
@@ -12,15 +12,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/ChengkaiXu123/vanguard-app?style=flat-square&label=release&color=E67700"></a>
+  <a href="https://github.com/Julianization/vanguard-app/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/Julianization/vanguard-app?style=flat-square&label=release&color=E67700"></a>
   <img alt="macOS 13.4 及以上" src="https://img.shields.io/badge/macOS-13.4%2B-1D1D1F?style=flat-square&logo=apple&logoColor=white">
   <img alt="Apple 芯片" src="https://img.shields.io/badge/Apple%20silicon-arm64-1D1D1F?style=flat-square">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases"><img alt="下载次数" src="https://img.shields.io/github/downloads/ChengkaiXu123/vanguard-app/total?style=flat-square&color=0A7CFF"></a>
+  <a href="https://github.com/Julianization/vanguard-app/releases"><img alt="下载次数" src="https://img.shields.io/github/downloads/Julianization/vanguard-app/total?style=flat-square&color=0A7CFF"></a>
   <a href="https://github.com/stablyai/orca"><img alt="基于 Orca" src="https://img.shields.io/badge/built%20on-Orca-6E6E73?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg">
+  <a href="https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/download-dark-zh.svg">
       <img src=".github/assets/download-light-zh.svg" height="52" alt="下载 Mac 版">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://chengkaixu123.github.io/vanguard/"><b>官网</b></a>
+  <a href="https://julianization.github.io/vanguard/"><b>官网</b></a>
   &nbsp;·&nbsp; <a href="#影片">影片</a>
   &nbsp;·&nbsp; <a href="#安装">安装</a>
   &nbsp;·&nbsp; <a href="#常见问题">常见问题</a>
@@ -50,7 +50,7 @@
 
 ## 影片
 
-<a href="https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard-film-1080p.mp4">
+<a href="https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard-film-1080p.mp4">
   <img src=".github/assets/film-poster.jpg" width="100%" alt="Vanguard 影片：蜂蜜果冻图标悬在地球的弧线上。点击播放。">
 </a>
 
@@ -60,10 +60,10 @@
 
 ## 安装
 
-1. **下载** [`Vanguard.dmg`](https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg)，打开后把 Vanguard 拖进「应用程序」。会用终端的话，一行命令：
+1. **下载** [`Vanguard.dmg`](https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg)，打开后把 Vanguard 拖进「应用程序」。会用终端的话，一行命令：
 
    ```bash
-   curl -L -o ~/Downloads/Vanguard.dmg https://github.com/ChengkaiXu123/vanguard-app/releases/latest/download/Vanguard.dmg && open ~/Downloads/Vanguard.dmg
+   curl -L -o ~/Downloads/Vanguard.dmg https://github.com/Julianization/vanguard-app/releases/latest/download/Vanguard.dmg && open ~/Downloads/Vanguard.dmg
    ```
 
 2. **放行一次。** 不是 App Store 来的应用，macOS 第一次会拦下：打开「系统设置 → 隐私与安全性」，点「仍要打开」。提示「已损坏」时运行：
@@ -130,14 +130,14 @@ Claude Code、Codex 这些已经是各家最强、迭代最快的执行者。Van
 <details>
 <summary><b>只想要刘海上的 HUD，可以吗？</b></summary>
 <br>
-可以，装 <a href="https://github.com/ChengkaiXu123/si-future-hud">SI Future HUD</a> 就行，它会继续维护。想带一支小队时再加 Vanguard，两个能装在同一台电脑上，各用各的数据目录。
+可以，装 <a href="https://github.com/Julianization/si-future-hud">SI Future HUD</a> 就行，它会继续维护。想带一支小队时再加 Vanguard，两个能装在同一台电脑上，各用各的数据目录。
 </details>
 
 <br>
 
-<a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/family-zh.jpg" width="100%" alt="两款产品。Vanguard，整支小队；SI Future HUD，只要刘海。"></a>
+<a href="https://github.com/Julianization/si-future-hud"><img src=".github/assets/family-zh.jpg" width="100%" alt="两款产品。Vanguard，整支小队；SI Future HUD，只要刘海。"></a>
 
-<p align="center">想带整支小队，用 <b>Vanguard</b> &nbsp;·&nbsp; 只要刘海，用 <a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a></p>
+<p align="center">想带整支小队，用 <b>Vanguard</b> &nbsp;·&nbsp; 只要刘海，用 <a href="https://github.com/Julianization/si-future-hud"><b>SI Future HUD</b></a></p>
 
 <br>
 
@@ -149,5 +149,5 @@ Vanguard 基于开源项目 [Orca](https://github.com/stablyai/orca)（MIT 协�
 
 <p align="center">
   <img src=".github/assets/icon.png" width="44" alt=""><br>
-  <sub>作者 <a href="https://github.com/ChengkaiXu123">许成凯</a> · 截图和动图均为演示数据</sub>
+  <sub>作者 <a href="https://github.com/Julianization">许成凯</a> · 截图和动图均为演示数据</sub>
 </p>
