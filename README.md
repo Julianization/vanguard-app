@@ -154,11 +154,11 @@ On first launch Vanguard finds your agents, creates three Bots (Pilot, Codex, Ch
 ## Works with the agents you already use
 
 <p>
-  <img src=".github/assets/agent-claude.png" height="40" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
-  <img src=".github/assets/agent-chatgpt.png" height="40" alt="Codex" title="Codex">&nbsp;&nbsp;
-  <img src=".github/assets/agent-cursor.png" height="40" alt="Cursor" title="Cursor">&nbsp;&nbsp;
-  <img src=".github/assets/agent-grok-bot.png" height="40" alt="Grok" title="Grok">&nbsp;&nbsp;
-  <img src=".github/assets/agent-chengxiaobang.png" height="40" alt="Chengxiaobang" title="Chengxiaobang">
+  <img src=".github/assets/agent-claude.png" height="44" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
+  <img src=".github/assets/agent-chatgpt.png" height="44" alt="Codex" title="Codex">&nbsp;&nbsp;
+  <img src=".github/assets/agent-cursor.png" height="44" alt="Cursor" title="Cursor">&nbsp;&nbsp;
+  <img src=".github/assets/agent-grok-bot.png" height="44" alt="Grok" title="Grok">&nbsp;&nbsp;
+  <img src=".github/assets/agent-chengxiaobang.png" height="44" alt="Chengxiaobang" title="Chengxiaobang">
 </p>
 
 Claude Code, Codex, Cursor, Gemini, Grok, OpenCode, Aider, Chengxiaobang and 30‑odd more. Vanguard brings no model of its own and replaces no agent: it drives each one through its official interface, so every upgrade they ship makes Vanguard better too.
@@ -223,15 +223,6 @@ Yes: <a href="https://github.com/ChengkaiXu123/si-future-hud">SI Future HUD</a> 
 ## Credits
 
 Vanguard is built on the open‑source [Orca](https://github.com/stablyai/orca) (MIT, © Lovecast Inc.); Bots, groups, workspaces and terminals come from it. This repository hosts Vanguard's releases, film and documentation.
-
-## Star history
-
-<a href="https://star-history.com/#ChengkaiXu123/vanguard-app&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ChengkaiXu123/vanguard-app&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=ChengkaiXu123/vanguard-app&type=Date" width="100%" alt="Star history chart">
-  </picture>
-</a>
 
 <br>
 

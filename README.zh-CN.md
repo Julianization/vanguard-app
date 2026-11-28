@@ -154,11 +154,11 @@
 ## 你在用的 agent，都能接
 
 <p>
-  <img src=".github/assets/agent-claude.png" height="40" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
-  <img src=".github/assets/agent-chatgpt.png" height="40" alt="Codex" title="Codex">&nbsp;&nbsp;
-  <img src=".github/assets/agent-cursor.png" height="40" alt="Cursor" title="Cursor">&nbsp;&nbsp;
-  <img src=".github/assets/agent-grok-bot.png" height="40" alt="Grok" title="Grok">&nbsp;&nbsp;
-  <img src=".github/assets/agent-chengxiaobang.png" height="40" alt="程小帮" title="程小帮">
+  <img src=".github/assets/agent-claude.png" height="44" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;
+  <img src=".github/assets/agent-chatgpt.png" height="44" alt="Codex" title="Codex">&nbsp;&nbsp;
+  <img src=".github/assets/agent-cursor.png" height="44" alt="Cursor" title="Cursor">&nbsp;&nbsp;
+  <img src=".github/assets/agent-grok-bot.png" height="44" alt="Grok" title="Grok">&nbsp;&nbsp;
+  <img src=".github/assets/agent-chengxiaobang.png" height="44" alt="程小帮" title="程小帮">
 </p>
 
 Claude Code、Codex、Cursor、Gemini、Grok、OpenCode、Aider、程小帮，还有 30 来种。Vanguard 不自带模型，也不替代任何 agent：它通过各家官方接口驱动，它们每次升级，Vanguard 也跟着变强。
@@ -223,15 +223,6 @@ Claude Code、Codex 这些已经是各家最强、迭代最快的执行者。Van
 ## 致谢
 
 Vanguard 基于开源项目 [Orca](https://github.com/stablyai/orca)（MIT 协议，© Lovecast Inc.）改造，Bot、群聊、工作区、终端这些底座来自它。这个仓库存放 Vanguard 的安装包、影片和说明。
-
-## Star 趋势
-
-<a href="https://star-history.com/#ChengkaiXu123/vanguard-app&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ChengkaiXu123/vanguard-app&type=Date&theme=dark">
-    <img src="https://api.star-history.com/svg?repos=ChengkaiXu123/vanguard-app&type=Date" width="100%" alt="Star 趋势图">
-  </picture>
-</a>
 
 <br>
 
