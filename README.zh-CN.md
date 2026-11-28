@@ -1,7 +1,7 @@
 <a href="https://chengkaixu123.github.io/vanguard/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.webp">
-    <img src=".github/assets/hero-light.webp" width="100%" alt="雨夜的天桥上，巨型粉色全息果冻俯视着一个仰头的人。Vanguard：从使用 AI，到带领 AI。">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark-zh.webp">
+    <img src=".github/assets/hero-light-zh.webp" width="100%" alt="雨夜的天桥上，巨型粉色全息果冻俯视着一个仰头的人。Vanguard：从使用 AI，到带领 AI。">
   </picture>
 </a>
 
@@ -38,83 +38,13 @@
 
 <br>
 
-## 派活，拍板，看全局。
-
-你在用的 agent，都在一个窗口里。**工作区**是“地方”，终端和对话都在这里。**活动**是“现在”：谁在干活，谁在等你。**Bots** 是“人”：有名字、有分工、有记忆的 AI 队友。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/overview-dark.jpg">
-  <img src=".github/assets/overview-light.jpg" width="100%" alt="Vanguard 窗口：左边是 Bots，中间是发布小队的群聊和一张 git push 审批卡，右边是 Bot 的资料。">
-</picture>
-
-<br>
-
-## 亮点
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h1-every-agent.jpg" width="100%" alt="在工作区点加号，列出电脑上所有 agent，可选模型和推理强度。">
-      <h3>所有 agent，一个窗口</h3>
-      在工作区点 <b>+</b>，你电脑上的 agent 都在。选好模型和推理强度，开对话或开终端；几个 agent 能在同一个工作树里并肩干活。
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h2-group-relay.gif" width="100%" alt="群聊里，一个 Bot 把修复交给另一个 Bot。">
-      <h3>像发消息一样派活</h3>
-      拉个群，@ 谁谁就干活；Lens 修不了的交给 Forge。一条消息最多接力 12 轮，点<b>停止</b>就停。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h3-across-apps.gif" width="100%" alt="终端里的 agent 通过内置 HUD 问程小帮桌面版。">
-      <h3>不同 App 里的 agent 互相说话</h3>
-      终端里的、桌面 App 里的、程小帮，一句话就能问到。Vanguard 当总机，每条消息都等你点头。
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h4-needs-you.gif" width="100%" alt="「需要你」列表、侧栏、状态栏和刘海同步更新。">
-      <h3>要你拍板的事集中一处</h3>
-      提问、审批、待验收排在最前面。处理一件，侧栏、状态栏和刘海一起更新。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h5-notch-hud.jpg" width="100%" alt="刘海展开成待审批和回复的面板。">
-      <h3>刘海 HUD，抬头看全局</h3>
-      谁在忙、谁卡住、各家额度还剩多少，一眼就知道。批准、拒绝、回答都能直接在刘海上做。
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h6-handoff.gif" width="100%" alt="Claude 的会话交给 Codex，带着同样的上下文接着干。">
-      <h3>换个 agent 接着干</h3>
-      Claude 额度快用完了？把会话交给 Codex，它带着上下文做完并提交，原会话原样留着。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h7-pixel-office.gif" width="100%" alt="像素办公室里每个 Bot 一个工位，闲着的去玩。">
-      <h3>像素办公室</h3>
-      每个 Bot 一个工位：问号是在等你，气泡是做完了。闲着的去打乒乓球，有活马上回来。
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h8-auto-connect.jpg" width="100%" alt="设置里列出电脑上找到的每个 agent 和体检结果。">
-      <h3>装上就能用</h3>
-      第一次打开，它自己找到你电脑上的 agent，逐个真握手体检，你同意了才接上。
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## 一个总机，每条线都经你同意。
-
-| 线路 | 怎么用 |
-| :-- | :-- |
-| **你的 Bot** | 群聊和私聊。@ 谁谁醒；没被叫到的 Bot，下次轮到时带上之后的最近 40 条。 |
-| **终端里的 agent** | 终端之间互相发消息；对方一空闲，Vanguard 就提醒它去看。 |
-| **桌面 App** | Claude、Codex、程小帮桌面版经内置 HUD 传话，每条都在刘海上等你点「发送」。 |
-| **来访的 agent** | 别的 agent 能来问你的 Bot，每次都要你同意。默认关闭。 |
-| **另一台 Mac** | 配对后，它的 Bot 能进你的群。端到端加密，只走直连。 |
-
-五条线，一套规矩：一条消息最多接力 12 轮；外人听不到群里的话；别人说的只当参考、不当指令；危险操作等你点头。
+<img src=".github/assets/statement-zh.webp" width="100%" alt="以前，你夹在 AI 中间：把 Codex 的结论复制给 Claude Code，一遍遍点“允许”，盯着谁做完了、谁卡住了。现在，它们是一支队伍。你只管派活、拍板、看全局。">
+<img src=".github/assets/before-after-zh.webp" width="100%" alt="之前：十几个窗口，你夹在中间。一道光扫过。之后：一个窗口，一支小队。">
+<img src=".github/assets/assign-zh.webp" width="100%" alt="第一幕，派活。@ 一个 Bot 它就开工，Bot 之间自己接力，一条消息最多接力 12 轮。">
+<img src=".github/assets/decide-zh.webp" width="100%" alt="第二幕，拍板。要你拍板的事一件不漏，批准、拒绝、回答都能在刘海上就地完成。">
+<img src=".github/assets/oversee-zh.webp" width="100%" alt="第三幕，看全局。像素办公室、用量和预算、刘海上的各家额度。">
+<img src=".github/assets/switchboard-zh.webp" width="100%" alt="总机。五条线，每条都经你同意：你的 Bot、终端里的 agent、桌面 App、来访的 agent、另一台 Mac。">
+<img src=".github/assets/squad-zh.webp" width="100%" alt="每个 Bot 都是你的队友：Forge、Lens、Harbor、程小帮，发呆、看书、打字、用电脑。">
 
 <br>
 
@@ -205,18 +135,9 @@ Claude Code、Codex 这些已经是各家最强、迭代最快的执行者。Van
 
 <br>
 
-## 同门产品
+<a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/family-zh.jpg" width="100%" alt="两款产品。Vanguard，整支小队；SI Future HUD，只要刘海。"></a>
 
-<table>
-  <tr>
-    <td width="72" valign="middle"><img src=".github/assets/icon.png" width="64" alt="Vanguard 图标"></td>
-    <td valign="middle"><b>Vanguard</b><br>整支小队：工作区、Bot 和群聊、审批、用量、像素办公室，内置 HUD。</td>
-  </tr>
-  <tr>
-    <td width="72" valign="middle"><a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/si-hud-logo.png" width="64" alt="SI Future HUD 图标"></a></td>
-    <td valign="middle"><a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a><br>只要刘海：额度、实时状态、审批和 agent 之间的传话，都在 MacBook 刘海周围。</td>
-  </tr>
-</table>
+<p align="center">想带整支小队，用 <b>Vanguard</b> &nbsp;·&nbsp; 只要刘海，用 <a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a></p>
 
 <br>
 

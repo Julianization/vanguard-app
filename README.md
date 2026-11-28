@@ -38,83 +38,13 @@
 
 <br>
 
-## Assign. Decide. Oversee.
-
-Every agent you already use, in one window. **Workspaces** are places, where terminals and chats live. **Activity** is now: who is working, and who is waiting for you. **Bots** are people: AI teammates with a name, a job and a memory.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/overview-dark.jpg">
-  <img src=".github/assets/overview-light.jpg" width="100%" alt="The Vanguard window: Bots on the left, a release squad's group chat in the middle with an approval card for git push, and a Bot's profile on the right.">
-</picture>
-
-<br>
-
-## Highlights
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h1-every-agent.jpg" width="100%" alt="Pressing + in a workspace lists every agent on the Mac, with model and effort.">
-      <h3>Every agent, one window</h3>
-      Press <b>+</b> in a workspace and every agent on your Mac is there. Pick a model and effort, then open a chat or a terminal. Several agents can work side by side in one worktree.
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h2-group-relay.gif" width="100%" alt="In a group chat, one Bot hands a fix to another.">
-      <h3>Assign like sending a message</h3>
-      Start a group and mention a Bot: it gets to work. What Lens can't fix goes to Forge. One message runs at most 12 turns in a chain, and <b>Stop</b> ends it.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h3-across-apps.gif" width="100%" alt="An agent in a terminal asks the Chengxiaobang desktop app through the built-in HUD.">
-      <h3>Agents across apps, talking</h3>
-      Terminal agents, desktop apps and Chengxiaobang reach each other with one message. Vanguard is the switchboard, and every message waits for your OK.
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h4-needs-you.gif" width="100%" alt="The Needs you list, the sidebar, the status bar and the notch update together.">
-      <h3>Everything that needs you, in one place</h3>
-      Questions, approvals and work to check come first. Handle one, and the sidebar, the status bar and the notch update together.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h5-notch-hud.jpg" width="100%" alt="The notch opens into a panel of waiting approvals and replies.">
-      <h3>The notch, at a glance</h3>
-      Who is busy, who is stuck, how much quota each provider has left. Approve, deny or answer right on the notch.
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h6-handoff.gif" width="100%" alt="A Claude session is handed to Codex, which carries on with the same context.">
-      <h3>Switch agents, keep going</h3>
-      Claude nearly out of quota? Hand the session to Codex. It picks up the context, finishes and commits. The original stays put.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h7-pixel-office.gif" width="100%" alt="A pixel office where each Bot has a desk; idle Bots go off to play.">
-      <h3>The pixel office</h3>
-      Every Bot has a desk. A question mark means it's waiting for you, a bubble means it's done. Idle Bots go play ping‑pong, and come back the moment work arrives.
-    </td>
-    <td width="50%" valign="top">
-      <img src=".github/assets/h8-auto-connect.jpg" width="100%" alt="Settings listing every agent found on the Mac, each with a health check.">
-      <h3>Set up by itself</h3>
-      On first launch it finds the agents on your Mac, really shakes hands with each one, and connects them only after you agree.
-    </td>
-  </tr>
-</table>
-
-<br>
-
-## One switchboard. Every line, with your OK.
-
-| Line | How it works |
-| :-- | :-- |
-| **Your Bots** | Groups and DMs. Mention a Bot to wake it; a Bot that wasn't called catches up on the last 40 messages next time. |
-| **Terminal agents** | Agents in terminals message each other. As soon as the receiver is idle, Vanguard tells it to check. |
-| **Desktop apps** | Claude, Codex and Chengxiaobang apps talk through the built‑in HUD. Each message waits on the notch until you press **Send**. |
-| **Visiting agents** | Other agents can ask your Bots, with your OK each time. Off by default. |
-| **Another Mac** | Pair it and its Bots join your groups. End‑to‑end encrypted, direct connections only. |
-
-Five lines, one set of rules: at most 12 chained turns per message, outsiders don't overhear, what others say is reference and never instructions, and risky steps wait for you.
+<img src=".github/assets/statement.webp" width="100%" alt="You used to sit between your AIs: copying Codex's answer into Claude Code, clicking Allow again and again, watching who was done and who was stuck. Now they work as a team. You just assign, decide and oversee.">
+<img src=".github/assets/before-after.webp" width="100%" alt="Before: a dozen windows with you in the middle. A beam of light sweeps across. After: one window, one squad.">
+<img src=".github/assets/assign.webp" width="100%" alt="Act I, Assign. Mention a Bot and it gets to work; Bots hand work to each other, up to 12 turns in a chain.">
+<img src=".github/assets/decide.webp" width="100%" alt="Act II, Decide. Nothing that needs you slips by: approve, deny or answer right on the notch.">
+<img src=".github/assets/oversee.webp" width="100%" alt="Act III, Oversee. The pixel office, usage and budget, and every quota on the notch.">
+<img src=".github/assets/switchboard.webp" width="100%" alt="The switchboard. Five lines, every one with your OK: your Bots, terminal agents, desktop apps, visiting agents and another Mac.">
+<img src=".github/assets/squad.webp" width="100%" alt="Every Bot is on your team: Forge, Lens, Harbor and Chengxiaobang, idle, reading, writing and on the computer.">
 
 <br>
 
@@ -205,18 +135,9 @@ Yes: <a href="https://github.com/ChengkaiXu123/si-future-hud">SI Future HUD</a> 
 
 <br>
 
-## Family
+<a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/family.jpg" width="100%" alt="Two products. Vanguard, the whole squad. SI Future HUD, just the notch."></a>
 
-<table>
-  <tr>
-    <td width="72" valign="middle"><img src=".github/assets/icon.png" width="64" alt="Vanguard icon"></td>
-    <td valign="middle"><b>Vanguard</b><br>The whole squad: workspaces, Bots and groups, approvals, usage, the pixel office, and the HUD built in.</td>
-  </tr>
-  <tr>
-    <td width="72" valign="middle"><a href="https://github.com/ChengkaiXu123/si-future-hud"><img src=".github/assets/si-hud-logo.png" width="64" alt="SI Future HUD icon"></a></td>
-    <td valign="middle"><a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a><br>Just the notch: quotas, live states, approvals and agent‑to‑agent messages around your MacBook's notch.</td>
-  </tr>
-</table>
+<p align="center"><b>Vanguard</b> for the whole squad &nbsp;·&nbsp; <a href="https://github.com/ChengkaiXu123/si-future-hud"><b>SI Future HUD</b></a> for just the notch</p>
 
 <br>
 
