@@ -112,7 +112,7 @@ Vanguard calls no model itself. Your code only goes to the agents you already us
 <details>
 <summary><b>How do I update?</b></summary>
 <br>
-Inside the company network, nothing to do: Vanguard downloads new versions in the background, and the status bar says when one is ready to restart into. Elsewhere, download the latest release from this page again.
+Nothing to do: Vanguard downloads new versions in the background, and the status bar says when one is ready to restart into. Outside the company network it fetches them from this page's releases. Downloaded a build older than 1.4.1796101276 outside the company network? Install the latest release once, and it keeps itself current from then on.
 </details>
 
 <details>
